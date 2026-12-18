@@ -2,6 +2,8 @@
 
 A command-line tool written in Go that analyzes Git repositories and provides contribution statistics per author in an ASCII table. Gitstics helps you understand who contributed what to your codebase and when, making it easier to track team productivity and code ownership.
 
+![Gitstics run three times on a demo repository: per-author commits and lines changed, the same filtered to .go files, and weekly code frequency per author](docs/screenshot.png)
+
 ## Features
 
 - Displays commit count per author
